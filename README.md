@@ -23,4 +23,4 @@ Figma ★ · 即时设计 · Photoshop · Illustrator · SAI2 · Rhino · Creo �
 
 📮 s-xxx-rrr@qq.com · 📱 131 8608 7587
 
-> 独立域名 sxrdesign.cn 备案中，即将上线
+> 我的个人网站sxrdesign.cn 
